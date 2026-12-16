@@ -1,14 +1,19 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Processes
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+OctoAcme uses a lightweight, cross-functional project lifecycle to turn ideas into measurable customer value. Work begins with stakeholder alignment and a clear project one-pager, then moves through planning, prioritized iterative delivery, controlled release, and retrospectives that feed action items back into the backlog.
 
-Hey Patricia240764!
+Our approach emphasizes customer-first thinking, clear ownership, small and testable increments, transparent risk and dependency communication, and evidence-informed decisions. The project manager coordinates delivery and stakeholder updates, the product manager owns outcomes and prioritization, developers and QA deliver and verify the solution, and stakeholders contribute input and approvals.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## Process documentation
 
-Remember, it's self-paced so feel free to take a break! ☕️
-
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/Patricia240764/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution & Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risk Management & Communication](docs/octoacme-risks-and-communication.md)
+- [Release & Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective & Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles & Personas](docs/octoacme-roles-and-personas.md)
 
 ---
 
